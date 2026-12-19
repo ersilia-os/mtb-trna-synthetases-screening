@@ -1,0 +1,10 @@
+model_id,version,note
+eos11sm,v1.0.0,
+eos12x7,v1.0.1,script 67 (2026-07); the 2026-02 notebook ersilia_models.ipynb used v1.0.0
+eos1lb5,v2.1.0,
+eos2xeq,v1.0.0,used v1.0.1; reset to v1.0.0 in 2026-12; valid-molecule outputs unchanged; unparseable SMILES now give an empty row instead of zeros
+eos3ujl,v1.0.0,
+eos42ez,v1.0.1,
+eos5jv3,v1.0.0,
+eos7m30,v1.0.0,
+eos8d8a,v2.0.0,
